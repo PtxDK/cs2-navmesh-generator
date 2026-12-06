@@ -2,7 +2,7 @@
   "name": "ze_quiver_p",
   "workshop_id": "3637394225",
   "archive": "3637394225_dir.vpk",
-  "map_pattern": "ze_quiver_p*",
+  "map_pattern": "[z]e_quiver_p.*",
   "walkable_seeds": [],
   "configured_name": "ze_quiver_p",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3637394225",

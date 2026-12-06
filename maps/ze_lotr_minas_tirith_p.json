@@ -2,7 +2,7 @@
   "name": "ze_lotr_minas_tirith_p",
   "workshop_id": "3314560349",
   "archive": "3314560349_dir.vpk",
-  "map_pattern": "ze_lotr_minas_tirith_p*",
+  "map_pattern": "[z]e_lotr_minas_tirith_p.*",
   "walkable_seeds": [],
   "configured_name": "ze_lotr_minas_tirith_p",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3314560349",

@@ -2,7 +2,7 @@
   "name": "ze_the_last_chapter",
   "workshop_id": "3634244648",
   "archive": "3634244648_dir.vpk",
-  "map_pattern": "ze_the_last_chapter*",
+  "map_pattern": "[z]e_the_last_chapter.*",
   "walkable_seeds": [],
   "configured_name": "ze_the_last_chapter",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3634244648",

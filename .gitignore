@@ -11,3 +11,8 @@
 *.zip
 /download-logs/
 /maps/download-report.json
+
+/generation-run/
+
+/output/*
+!/output/README.md

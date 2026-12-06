@@ -2,7 +2,7 @@
   "name": "ze_potc_p",
   "workshop_id": "3084219587",
   "archive": "3084219587.vpk",
-  "map_pattern": "ze_potc_p*",
+  "map_pattern": "[z]e_potc_p.*",
   "walkable_seeds": [],
   "configured_name": "ze_potc_p",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3084219587",

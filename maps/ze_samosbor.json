@@ -2,7 +2,7 @@
   "name": "ze_samosbor",
   "workshop_id": "3558923245",
   "archive": "3558923245_dir.vpk",
-  "map_pattern": "ze_samosbor*",
+  "map_pattern": "[z]e_samosbor.*",
   "walkable_seeds": [],
   "configured_name": "ze_samosbor",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3558923245",

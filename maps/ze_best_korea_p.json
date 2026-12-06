@@ -2,7 +2,7 @@
   "name": "ze_best_korea_p",
   "workshop_id": "3683711921",
   "archive": "3683711921_dir.vpk",
-  "map_pattern": "ze_best_korea_p*",
+  "map_pattern": "[z]e_best_korea_p.*",
   "walkable_seeds": [],
   "configured_name": "ze_best_korea",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3683711921",

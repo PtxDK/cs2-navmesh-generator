@@ -7,6 +7,9 @@ param(
     [string]$ExporterRoot = (Join-Path $PSScriptRoot '../../cs2-hammer-nav-exporter'),
     [string]$ZrToolsRoot = (Join-Path $PSScriptRoot '../../cs2fixes-zr-tools'),
     [Alias('SkipIacStage')][switch]$SkipRepositoryStage,
+    [switch]$KeepAllIslands,
+    [switch]$CloseGeneratedHammer,
+    [ValidatePattern('^[A-Za-z0-9_-]+$')][string]$AddonName='navgen_probe',
     [switch]$AllowInjection
 )
 $ErrorActionPreference = 'Stop'
@@ -26,16 +29,18 @@ $argsForPipeline = @{
     Cs2Root = $Cs2Root
     MapPattern = $map.map_pattern
     ExtractionDirectory = Join-Path $root ('work/' + $map.name)
+    AddonName = $AddonName
     OutputDirectory = Join-Path $root ('nav-output/' + $map.name)
 }
-if (@($map.walkable_seeds).Count -gt 0) { $argsForPipeline.WalkableSeed = [string[]]$map.walkable_seeds }
+if ($KeepAllIslands) { $argsForPipeline.KeepAllIslands=$true }
+if (-not $KeepAllIslands -and @($map.walkable_seeds).Count -gt 0) { $argsForPipeline.WalkableSeed = [string[]]$map.walkable_seeds }
 switch ($Mode) {
     'Plan' { $argsForPipeline.PlanOnly = $true }
     'Extract' { $argsForPipeline.ExtractOnly = $true }
     'Generate' {
         if (-not $AllowInjection) { throw 'Generation launches Hammer and injects the exporter helper. Supply -AllowInjection explicitly.' }
         $argsForPipeline.AllowInjection = $true
-        $argsForPipeline.ForceClose = $false
+        $argsForPipeline.ForceClose = [bool]$CloseGeneratedHammer
     }
 }
 if ($Mode -in @('Validate','Generate')) {
@@ -48,7 +53,14 @@ if ($Mode -in @('Validate','Generate')) {
     $argsForPipeline.VMapPath = $vmap
     if ($Mode -eq 'Validate') { $argsForPipeline.PlanOnly = $true }
 }
-& $pipeline @argsForPipeline
+$hadWindowStyle=$PSDefaultParameterValues.ContainsKey('Start-Process:WindowStyle')
+$previousWindowStyle=$PSDefaultParameterValues['Start-Process:WindowStyle']
+try {
+ if($Mode -eq 'Generate'){$PSDefaultParameterValues['Start-Process:WindowStyle']='Hidden'}
+ & $pipeline @argsForPipeline
+} finally {
+ if($hadWindowStyle){$PSDefaultParameterValues['Start-Process:WindowStyle']=$previousWindowStyle}else{$PSDefaultParameterValues.Remove('Start-Process:WindowStyle')}
+}
 
 if($Mode -eq 'Generate' -and -not $SkipRepositoryStage) {
  & (Join-Path $PSScriptRoot 'Publish-NavMeshToZRTools.ps1') -NavPath (Join-Path $root ('nav-output/'+$map.name+'/'+$map.name+'.nav')) -MapName $map.name -ZrToolsRoot $ZrToolsRoot -WorkshopId $map.workshop_id

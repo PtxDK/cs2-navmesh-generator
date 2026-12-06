@@ -2,7 +2,7 @@
   "name": "ze_minecraft_sakura",
   "workshop_id": "3184013959",
   "archive": "3184013959_dir.vpk",
-  "map_pattern": "ze_minecraft_sakura*",
+  "map_pattern": "[z]e_minecraft_sakura.*",
   "walkable_seeds": [],
   "configured_name": "ze_minecraft_sakura",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3184013959",

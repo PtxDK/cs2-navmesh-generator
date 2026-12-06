@@ -2,7 +2,7 @@
   "name": "ze_squid_game",
   "workshop_id": "3390192395",
   "archive": "3390192395_dir.vpk",
-  "map_pattern": "ze_squid_game*",
+  "map_pattern": "[z]e_squid_game.*",
   "walkable_seeds": [],
   "configured_name": "ze_squid_game",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3390192395",

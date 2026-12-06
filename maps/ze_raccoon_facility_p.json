@@ -2,7 +2,7 @@
   "name": "ze_raccoon_facility_p",
   "workshop_id": "3075694806",
   "archive": "3075694806.vpk",
-  "map_pattern": "ze_raccoon_facility_p*",
+  "map_pattern": "[z]e_raccoon_facility_p.*",
   "walkable_seeds": [],
   "configured_name": "ze_raccoon_facility_p",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3075694806",

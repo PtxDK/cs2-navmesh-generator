@@ -1,6 +1,6 @@
 # CS2 NAV Mesh Generator
 
-Windows workflow for extracting CS2 Workshop maps, generating navigation through Hammer, independently validating the output, and staging final meshes into the sibling `cs2fixes-zr-tools/navmeshes` repository. The native exporter remains a separate pinned dependency. This repository is currently local and unpublished.
+Windows workflow for extracting CS2 Workshop maps, generating navigation through Hammer, independently validating the output, and staging final meshes into the sibling `cs2fixes-zr-tools/navmeshes` repository. The native exporter remains a separate pinned dependency. The generator is published at https://github.com/PtxDK/cs2-navmesh-generator.
 
 ## Layout
 
@@ -45,3 +45,17 @@ Every downloaded map gets a JSON config with its actual archive/map name and an 
 Generated scratch data is in ignored `work/` and `nav-output/`. `Publish-NavMeshToZRTools.ps1` parses the NAV with Source2Viewer, rejects empty/invalid output, checks generation-summary hashes and writes the NAV plus provenance metadata into `cs2fixes-zr-tools/navmeshes/`. ZR Tools packages these as `maps/<map>.nav` in its release ZIP. Its generic navigation plugin chooses the current map's valid custom mesh before resource loading, otherwise packaged/default NAV. Ansible installs the release maps and preserves live settings/routes. No hardcoded map list is required for loading. Map reload is required after replacing loaded NAV data.
 
 No Workshop assets, decompiled map sources, native executable dependencies or credentials belong in either public repository. Finished generated NAVs and provenance belong in ZR Tools. Generation and staging do not commit, push or deploy.
+
+## Resumable all-map generation
+
+`maps.txt` is the input queue: one configured map name per line, with `#` comments allowed. Completed NAVs and provenance remain in `output/`. Existing output NAVs are independently validated and reused, never regenerated; existing prior `nav-output/<map>/` results are imported on first run. An invalid existing output is reported as a failure rather than overwritten. Remove the particular output file explicitly to regenerate it.
+
+```powershell
+./tools/Invoke-ZEGeneration.ps1 -AllowInjection -PruneCompletedScratch
+```
+
+Close normal CS2 and Hammer before starting. The batch opens one owned Hammer tools process at a time, retaining disconnected walkable islands for teleport-separated stages, and closes that process after export. It does not kill a pre-existing game session. `-PruneCompletedScratch` removes only verified batch-created scratch directories to limit disk use; logs, summaries and final NAVs remain. `generation-run/status.json` and per-map logs record progress and failures. Re-run the same command to reuse completed outputs and retry incomplete maps. `-InputFile`, `-OutputDirectory` and `-MapNames` select a custom queue/output/subset.
+
+Validated files are copied to sibling `cs2fixes-zr-tools/navmeshes/`. Commit/publish them there for IaC to import through its verified ZR Tools GitHub release. The generator does not create direct IaC copies or modify the live game server.
+
+The MIT license covers this repository's orchestration code. The external exporter, Source2Viewer, SteamCMD and Workshop content retain their own licenses.

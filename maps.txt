@@ -1,0 +1,34 @@
+# One map per line; names match maps/*.json configs.
+# Existing output/<map>.nav files are validated and copied, never regenerated.
+ze_naruto_z
+ze_best_korea_p
+ze_blackmesa_escape_p
+ze_boatescape101_p
+ze_colors_p
+ze_dark_souls
+ze_doomglaven
+ze_elevator_escape_p
+ze_funny_runner
+ze_icecap_escape_p
+ze_jurassicpark_escape_p
+ze_jurassicpark_p
+ze_lotr_helms_deep_p
+ze_lotr_minas_tiret_p
+ze_lotr_minas_tirith_p
+ze_lotr_mines_of_moria_p
+ze_lotr_mount_doom_p
+ze_mario_tower_p
+ze_minecraft_sakura
+ze_miside
+ze_ocean_base_escape_p
+ze_potc_p
+ze_quiver_p
+ze_raccoon_facility_p
+ze_rooftop_runaway1_p
+ze_rooftop_runaway2_p
+ze_samosbor
+ze_squid_game
+ze_surf_gypt_p
+ze_the_last_chapter
+ze_toggle_theory
+ze_trainsanity

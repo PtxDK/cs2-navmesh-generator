@@ -2,7 +2,7 @@
   "name": "ze_miside",
   "workshop_id": "3432667287",
   "archive": "3432667287_dir.vpk",
-  "map_pattern": "ze_miside*",
+  "map_pattern": "[z]e_miside.*",
   "walkable_seeds": [],
   "configured_name": "ze_miside",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3432667287",

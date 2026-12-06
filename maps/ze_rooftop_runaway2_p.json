@@ -2,7 +2,7 @@
   "name": "ze_rooftop_runaway2_p",
   "workshop_id": "3075967570",
   "archive": "3075967570.vpk",
-  "map_pattern": "ze_rooftop_runaway2_p*",
+  "map_pattern": "[z]e_rooftop_runaway2_p.*",
   "walkable_seeds": [],
   "configured_name": "ze_rooftop_runaway2_p",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3075967570",

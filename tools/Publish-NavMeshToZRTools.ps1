@@ -28,6 +28,11 @@ if(Test-Path -LiteralPath $summaryPath){
  if($summary.official_nav_sha256.ToLowerInvariant() -ne $hash){throw 'NAV hash differs from its generation summary.'}
  $generated=$summary.generated_at;$sourceHash=$summary.input_sha256
 }
+if(-not $generated -and (Test-Path -LiteralPath ($NavPath+'.metadata.json'))){
+ $prior=Get-Content -Raw -LiteralPath ($NavPath+'.metadata.json')|ConvertFrom-Json
+ if($prior.sha256 -ne $hash){throw 'Existing NAV metadata hash mismatch.'}
+ $generated=$prior.generated_at;$sourceHash=$prior.source_vmap_sha256
+}
 $directory=Join-Path $ZrToolsRoot 'navmeshes'
 New-Item -ItemType Directory -Force -Path $directory|Out-Null
 $destination=Join-Path $directory "$MapName.nav"

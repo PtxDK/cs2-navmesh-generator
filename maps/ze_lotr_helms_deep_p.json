@@ -2,7 +2,7 @@
   "name": "ze_lotr_helms_deep_p",
   "workshop_id": "3182611588",
   "archive": "3182611588.vpk",
-  "map_pattern": "ze_lotr_helms_deep_p*",
+  "map_pattern": "[z]e_lotr_helms_deep_p.*",
   "walkable_seeds": [],
   "configured_name": "ze_lotr_helms_deep_p",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3182611588",

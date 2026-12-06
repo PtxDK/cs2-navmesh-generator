@@ -2,7 +2,7 @@
   "name": "ze_lotr_mines_of_moria_p",
   "workshop_id": "3220471698",
   "archive": "3220471698.vpk",
-  "map_pattern": "ze_lotr_mines_of_moria_p*",
+  "map_pattern": "[z]e_lotr_mines_of_moria_p.*",
   "walkable_seeds": [],
   "configured_name": "ze_lotr_mines_of_moria_p",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3220471698",

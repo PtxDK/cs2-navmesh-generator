@@ -2,7 +2,7 @@
   "name": "ze_surf_gypt_p",
   "workshop_id": "3082188705",
   "archive": "3082188705_dir.vpk",
-  "map_pattern": "ze_surf_gypt_p*",
+  "map_pattern": "[z]e_surf_gypt_p.*",
   "walkable_seeds": [],
   "configured_name": "ze_surf_gypt_p",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3082188705",

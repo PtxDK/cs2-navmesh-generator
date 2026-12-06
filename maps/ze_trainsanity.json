@@ -2,7 +2,7 @@
   "name": "ze_trainsanity",
   "workshop_id": "3372089032",
   "archive": "3372089032_dir.vpk",
-  "map_pattern": "ze_trainsanity*",
+  "map_pattern": "[z]e_trainsanity.*",
   "walkable_seeds": [],
   "configured_name": "ze_trainsanity",
   "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3372089032",

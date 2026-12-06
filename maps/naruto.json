@@ -2,7 +2,7 @@
   "name": "ze_naruto_z",
   "workshop_id": "3361027839",
   "archive": "3361027839_dir.vpk",
-  "map_pattern": "ze_naruto_z*",
+  "map_pattern": "[z]e_naruto_z.*",
   "walkable_seeds": [],
   "notes": "No custom seeds validated yet. Spawn seeding may omit later teleport-separated stages."
 }
