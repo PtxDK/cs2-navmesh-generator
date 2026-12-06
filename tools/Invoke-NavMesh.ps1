@@ -7,6 +7,8 @@ param(
     [string]$ExporterRoot = (Join-Path $PSScriptRoot '../../cs2-hammer-nav-exporter'),
     [string]$ZrToolsRoot = (Join-Path $PSScriptRoot '../../cs2fixes-zr-tools'),
     [Alias('SkipIacStage')][switch]$SkipRepositoryStage,
+    [ValidateRange(30,3600)][int]$ReadyTimeoutSeconds=300,
+    [ValidateRange(0,120)][int]$ReadyGraceSeconds=20,
     [switch]$KeepAllIslands,
     [switch]$CloseGeneratedHammer,
     [ValidatePattern('^[A-Za-z0-9_-]+$')][string]$AddonName='navgen_probe',
@@ -39,6 +41,8 @@ switch ($Mode) {
     'Extract' { $argsForPipeline.ExtractOnly = $true }
     'Generate' {
         if (-not $AllowInjection) { throw 'Generation launches Hammer and injects the exporter helper. Supply -AllowInjection explicitly.' }
+        $argsForPipeline.ReadyTimeoutSeconds=$ReadyTimeoutSeconds
+        $argsForPipeline.ReadyGraceSeconds=$ReadyGraceSeconds
         $argsForPipeline.AllowInjection = $true
         $argsForPipeline.ForceClose = [bool]$CloseGeneratedHammer
     }

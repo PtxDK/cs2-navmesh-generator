@@ -87,3 +87,5 @@ git clone https://github.com/PtxDK/cs2-hammer-nav-exporter.git ../cs2-hammer-nav
 git -C ../cs2-hammer-nav-exporter checkout b07254a39d099b8ff2a76d3105e24c8ebb2e9852
 ./tools/Build-Exporter.ps1
 ```
+
+For slow-loading maps, the batch also accepts `-ReadyTimeoutSeconds 900 -ReadyGraceSeconds 90`. These adjust Hammer startup readiness, not NAV validity checks. Use `-MapNames` to retry selected failures while preserving completed output files.

@@ -1,5 +1,5 @@
 [CmdletBinding()]
-param([switch]$AllowInjection,[switch]$PruneCompletedScratch,[string[]]$MapNames,[string]$InputFile=(Join-Path $PSScriptRoot '../maps.txt'),[string]$OutputDirectory=(Join-Path $PSScriptRoot '../output'))
+param([switch]$AllowInjection,[switch]$PruneCompletedScratch,[string[]]$MapNames,[int]$ReadyTimeoutSeconds=300,[int]$ReadyGraceSeconds=20,[string]$InputFile=(Join-Path $PSScriptRoot '../maps.txt'),[string]$OutputDirectory=(Join-Path $PSScriptRoot '../output'))
 $ErrorActionPreference='Stop'
 if(-not $AllowInjection){throw 'Supply -AllowInjection to authorize the owned Hammer automation process.'}
 $root=Split-Path $PSScriptRoot -Parent
@@ -22,7 +22,7 @@ function Copy-ValidatedOutput([string]$Nav,[object]$Map){
 }
 $results=[Collections.Generic.List[object]]::new()
 $state=[ordered]@{started_at=[DateTime]::UtcNow.ToString('o');status='running';current_map=$null;phase='preflight';results=@()}
-function Save-State { $state.results=$results.ToArray();$state|ConvertTo-Json -Depth 10|Set-Content -LiteralPath (Join-Path $runRoot 'status.json') -Encoding utf8NoBOM }
+function Save-State { $state.output_count=@(Get-ChildItem -LiteralPath $OutputDirectory -Filter "*.nav").Count;$state.results=$results.ToArray();$state|ConvertTo-Json -Depth 10|Set-Content -LiteralPath (Join-Path $runRoot 'status.json') -Encoding utf8NoBOM }
 function Remove-OwnedMapTree([string]$Parent,[string]$Name){
  if($Name -notmatch '^[A-Za-z0-9_-]+$'){throw 'Invalid scratch map name'}
  $allowed=[IO.Path]::GetFullPath($Parent);$target=[IO.Path]::GetFullPath((Join-Path $allowed $Name))
@@ -82,7 +82,7 @@ foreach($config in $configs){
    & (Join-Path $PSScriptRoot 'Invoke-NavMesh.ps1') -Mode Extract -MapConfig $config.FullName -AddonName navgen_batch
   }
   $state.phase='generate';Save-State
-  & (Join-Path $PSScriptRoot 'Invoke-NavMesh.ps1') -Mode Generate -MapConfig $config.FullName -KeepAllIslands -AllowInjection -CloseGeneratedHammer -AddonName navgen_batch
+  & (Join-Path $PSScriptRoot 'Invoke-NavMesh.ps1') -Mode Generate -MapConfig $config.FullName -KeepAllIslands -AllowInjection -CloseGeneratedHammer -AddonName navgen_batch -ReadyTimeoutSeconds $ReadyTimeoutSeconds -ReadyGraceSeconds $ReadyGraceSeconds
   $metadata=Copy-ValidatedOutput (Join-Path $root ('nav-output/'+$m.name+'/'+$m.name+'.nav')) $m
   $entry.status='complete';$entry.areas=$metadata.areas;$entry.ladders=$metadata.ladders;$entry.bytes=$metadata.bytes;$entry.sha256=$metadata.sha256;$entry.seed_policy='keep_all_islands'
   if($PruneCompletedScratch){
