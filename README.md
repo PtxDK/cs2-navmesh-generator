@@ -2,6 +2,16 @@
 
 Windows workflow for extracting CS2 Workshop maps, generating navigation through Hammer, independently validating the output, and staging final meshes into the sibling `cs2fixes-zr-tools/navmeshes` repository. The native exporter remains a separate pinned dependency. The generator is published at https://github.com/PtxDK/cs2-navmesh-generator.
 
+## Required native exporter
+
+**This repository requires [PtxDK/cs2-hammer-nav-exporter](https://github.com/PtxDK/cs2-hammer-nav-exporter)**, our fork of [Kroytz's original exporter](https://github.com/Kroytz/cs2-hammer-nav-exporter). The exact source URL and tested commit are declared in [`exporter.lock.json`](exporter.lock.json); generation refuses a different checkout revision. Prepare the sibling dependency reproducibly with:
+
+```powershell
+./tools/Initialize-Exporter.ps1 -Build
+```
+
+The exporter provides the C++ Hammer injection/generation/export engine. This repository provides downloads, the text queue, batch/resume behavior, validation and release staging. They remain separate to preserve upstream history and attribution and allow independent updates; separation is organizational, not a requirement of CS2. The pinned external source is not bundled or relicensed as this repository's MIT code.
+
 ## Layout
 
 ```text
