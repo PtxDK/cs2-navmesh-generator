@@ -1,0 +1,10 @@
+{
+  "name": "ze_dark_souls",
+  "workshop_id": "3387284574",
+  "archive": "3387284574_dir.vpk",
+  "map_pattern": "ze_dark_souls*",
+  "walkable_seeds": [],
+  "configured_name": "ze_dark_souls",
+  "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3387284574",
+  "notes": "Default spawn seeding is a starting point. Verify all teleport-separated stages and ladder coverage."
+}

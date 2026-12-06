@@ -1,0 +1,10 @@
+{
+  "name": "ze_icecap_escape_p",
+  "workshop_id": "3075976468",
+  "archive": "3075976468_dir.vpk",
+  "map_pattern": "ze_icecap_escape_p*",
+  "walkable_seeds": [],
+  "configured_name": "ze_icecap_escape_p",
+  "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3075976468",
+  "notes": "Default spawn seeding is a starting point. Verify all teleport-separated stages and ladder coverage."
+}

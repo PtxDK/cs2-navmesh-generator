@@ -1,0 +1,10 @@
+{
+  "name": "ze_blackmesa_escape_p",
+  "workshop_id": "3083632383",
+  "archive": "3083632383.vpk",
+  "map_pattern": "ze_blackmesa_escape_p*",
+  "walkable_seeds": [],
+  "configured_name": "ze_blackmesa_escape_p",
+  "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3083632383",
+  "notes": "Default spawn seeding is a starting point. Verify all teleport-separated stages and ladder coverage."
+}

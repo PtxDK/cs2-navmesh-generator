@@ -1,0 +1,333 @@
+{
+  "appid": 730,
+  "scope": "union of enabled ZE CS2Fixes maps and MapChooser rotation",
+  "maps": [
+    {
+      "name": "ze_best_korea_p",
+      "configured_name": "ze_best_korea",
+      "workshop_id": "3683711921",
+      "configured_workshop_id": "3389159351",
+      "title": "ze_best_korea_p",
+      "bytes_hint": 278566947,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3683711921",
+      "already_installed": false
+    },
+    {
+      "name": "ze_blackmesa_escape_p",
+      "configured_name": "ze_blackmesa_escape_p",
+      "workshop_id": "3083632383",
+      "configured_workshop_id": null,
+      "title": "ze_blackmesa_escape_p",
+      "bytes_hint": 115390609,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3083632383",
+      "already_installed": false
+    },
+    {
+      "name": "ze_boatescape101_p",
+      "configured_name": "ze_boatescape101_p",
+      "workshop_id": "3070281654",
+      "configured_workshop_id": null,
+      "title": "ze_boatescape101_p",
+      "bytes_hint": 48753099,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3070281654",
+      "already_installed": false
+    },
+    {
+      "name": "ze_colors_p",
+      "configured_name": "ze_colors_p",
+      "workshop_id": "3099208354",
+      "configured_workshop_id": null,
+      "title": "ze_colors_p",
+      "bytes_hint": 71048199,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3099208354",
+      "already_installed": false
+    },
+    {
+      "name": "ze_dark_souls",
+      "configured_name": "ze_dark_souls",
+      "workshop_id": "3387284574",
+      "configured_workshop_id": "3389159648",
+      "title": "ze_dark_souls",
+      "bytes_hint": 1143581444,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3387284574",
+      "already_installed": true
+    },
+    {
+      "name": "ze_doomglaven",
+      "configured_name": "ze_doomglaven",
+      "workshop_id": "3544592970",
+      "configured_workshop_id": "3389170713",
+      "title": "ze_doomglaven",
+      "bytes_hint": 504834710,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3544592970",
+      "already_installed": false
+    },
+    {
+      "name": "ze_elevator_escape_p",
+      "configured_name": "ze_elevator_escape_p",
+      "workshop_id": "3135918205",
+      "configured_workshop_id": null,
+      "title": "ze_ELEVATOR_escape_p",
+      "bytes_hint": 154562716,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3135918205",
+      "already_installed": false
+    },
+    {
+      "name": "ze_funny_runner",
+      "configured_name": "ze_funny_runner",
+      "workshop_id": "3606121800",
+      "configured_workshop_id": "3389169328",
+      "title": "ze_funny_runner",
+      "bytes_hint": 172904496,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3606121800",
+      "already_installed": false
+    },
+    {
+      "name": "ze_icecap_escape_p",
+      "configured_name": "ze_icecap_escape_p",
+      "workshop_id": "3075976468",
+      "configured_workshop_id": null,
+      "title": "ze_icecap_escape_p",
+      "bytes_hint": 130833122,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3075976468",
+      "already_installed": false
+    },
+    {
+      "name": "ze_jurassicpark_escape_p",
+      "configured_name": "ze_jurassicpark_escape_p",
+      "workshop_id": "3397749308",
+      "configured_workshop_id": null,
+      "title": "ze_jurassicpark_escape_p",
+      "bytes_hint": 108130720,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3397749308",
+      "already_installed": false
+    },
+    {
+      "name": "ze_jurassicpark_p",
+      "configured_name": "ze_jurassicpark_p",
+      "workshop_id": "3083543662",
+      "configured_workshop_id": null,
+      "title": "ze_jurassicpark_p",
+      "bytes_hint": 139538483,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3083543662",
+      "already_installed": true
+    },
+    {
+      "name": "ze_lotr_helms_deep_p",
+      "configured_name": "ze_lotr_helms_deep_p",
+      "workshop_id": "3182611588",
+      "configured_workshop_id": "3182611588",
+      "title": "ze_lotr_helms_deep_p",
+      "bytes_hint": 105793088,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3182611588",
+      "already_installed": true
+    },
+    {
+      "name": "ze_lotr_minas_tiret_p",
+      "configured_name": "ze_lotr_minas_tiret_p",
+      "workshop_id": "3418753441",
+      "configured_workshop_id": null,
+      "title": "ze_LOTR_Minas_Tiret_p",
+      "bytes_hint": 116934252,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3418753441",
+      "already_installed": false
+    },
+    {
+      "name": "ze_lotr_minas_tirith_p",
+      "configured_name": "ze_lotr_minas_tirith_p",
+      "workshop_id": "3314560349",
+      "configured_workshop_id": null,
+      "title": "ze_LOTR_Minas_Tirith_p",
+      "bytes_hint": 480089810,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3314560349",
+      "already_installed": false
+    },
+    {
+      "name": "ze_lotr_mines_of_moria_p",
+      "configured_name": "ze_lotr_mines_of_moria_p",
+      "workshop_id": "3220471698",
+      "configured_workshop_id": "3220471698",
+      "title": "ze_lotr_mines_of_moria_p",
+      "bytes_hint": 182163114,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3220471698",
+      "already_installed": true
+    },
+    {
+      "name": "ze_lotr_mount_doom_p",
+      "configured_name": "ze_lotr_mount_doom_p",
+      "workshop_id": "3266739716",
+      "configured_workshop_id": null,
+      "title": "ze_LOTR_Mount_Doom_p",
+      "bytes_hint": 163646327,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3266739716",
+      "already_installed": false
+    },
+    {
+      "name": "ze_mario_tower_p",
+      "configured_name": "ze_mario_tower_p",
+      "workshop_id": "3077381254",
+      "configured_workshop_id": null,
+      "title": "ze_mario_tower_p",
+      "bytes_hint": 102779988,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3077381254",
+      "already_installed": false
+    },
+    {
+      "name": "ze_minecraft_sakura",
+      "configured_name": "ze_minecraft_sakura",
+      "workshop_id": "3184013959",
+      "configured_workshop_id": "3389167159",
+      "title": "ze_minecraft_sakura",
+      "bytes_hint": 324740113,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3184013959",
+      "already_installed": false
+    },
+    {
+      "name": "ze_miside",
+      "configured_name": "ze_miside",
+      "workshop_id": "3432667287",
+      "configured_workshop_id": "3389163347",
+      "title": "ze_MiSide",
+      "bytes_hint": 594670919,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3432667287",
+      "already_installed": false
+    },
+    {
+      "name": "ze_naruto_z",
+      "configured_name": "ze_naruto_za",
+      "workshop_id": "3361027839",
+      "configured_workshop_id": "3361027839",
+      "title": "ze_naruto_z",
+      "bytes_hint": 491978474,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3361027839",
+      "already_installed": true
+    },
+    {
+      "name": "ze_ocean_base_escape_p",
+      "configured_name": "ze_ocean_base_escape_p",
+      "workshop_id": "3076043478",
+      "configured_workshop_id": null,
+      "title": "ze_ocean_base_escape_p",
+      "bytes_hint": 131744762,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3076043478",
+      "already_installed": false
+    },
+    {
+      "name": "ze_potc_p",
+      "configured_name": "ze_potc_p",
+      "workshop_id": "3084219587",
+      "configured_workshop_id": null,
+      "title": "ze_PotC_p",
+      "bytes_hint": 133807025,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3084219587",
+      "already_installed": false
+    },
+    {
+      "name": "ze_quiver_p",
+      "configured_name": "ze_quiver_p",
+      "workshop_id": "3637394225",
+      "configured_workshop_id": "3389165126",
+      "title": "ze_quiver_p",
+      "bytes_hint": 220810661,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3637394225",
+      "already_installed": false
+    },
+    {
+      "name": "ze_raccoon_facility_p",
+      "configured_name": "ze_raccoon_facility_p",
+      "workshop_id": "3075694806",
+      "configured_workshop_id": null,
+      "title": "ze_raccoon_facility_p",
+      "bytes_hint": 130674378,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3075694806",
+      "already_installed": false
+    },
+    {
+      "name": "ze_rooftop_runaway1_p",
+      "configured_name": "ze_rooftop_runaway1_p",
+      "workshop_id": "3075946829",
+      "configured_workshop_id": null,
+      "title": "ze_rooftop_runaway1_p",
+      "bytes_hint": 71961489,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3075946829",
+      "already_installed": false
+    },
+    {
+      "name": "ze_rooftop_runaway2_p",
+      "configured_name": "ze_rooftop_runaway2_p",
+      "workshop_id": "3075967570",
+      "configured_workshop_id": null,
+      "title": "ze_rooftop_runaway2_p",
+      "bytes_hint": 83280756,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3075967570",
+      "already_installed": false
+    },
+    {
+      "name": "ze_samosbor",
+      "configured_name": "ze_samosbor",
+      "workshop_id": "3558923245",
+      "configured_workshop_id": "3389162924",
+      "title": "ze_SAMOSBOR",
+      "bytes_hint": 554964515,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3558923245",
+      "already_installed": false
+    },
+    {
+      "name": "ze_squid_game",
+      "configured_name": "ze_squid_game",
+      "workshop_id": "3390192395",
+      "configured_workshop_id": "3389160964",
+      "title": "ze_Squid_Game",
+      "bytes_hint": 235265852,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3390192395",
+      "already_installed": false
+    },
+    {
+      "name": "ze_surf_gypt_p",
+      "configured_name": "ze_surf_gypt_p",
+      "workshop_id": "3082188705",
+      "configured_workshop_id": null,
+      "title": "ze_surf_gypt_p",
+      "bytes_hint": 146000577,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3082188705",
+      "already_installed": false
+    },
+    {
+      "name": "ze_the_last_chapter",
+      "configured_name": "ze_the_last_chapter",
+      "workshop_id": "3634244648",
+      "configured_workshop_id": "3389164230",
+      "title": "ze_the_last_chapter",
+      "bytes_hint": 278161132,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3634244648",
+      "already_installed": false
+    },
+    {
+      "name": "ze_toggle_theory",
+      "configured_name": "ze_toggle_theory",
+      "workshop_id": "3551455108",
+      "configured_workshop_id": "3389167912",
+      "title": "ze_toggle_theory",
+      "bytes_hint": 347442060,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3551455108",
+      "already_installed": false
+    },
+    {
+      "name": "ze_trainsanity",
+      "configured_name": "ze_trainsanity",
+      "workshop_id": "3372089032",
+      "configured_workshop_id": null,
+      "title": "ze_trainsanity",
+      "bytes_hint": 211292778,
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3372089032",
+      "already_installed": false
+    }
+  ],
+  "excluded": [
+    {
+      "configured_map": "ze_rainbow_world_p",
+      "configured_workshop_id": "3389158793",
+      "reason": "Removed from IaC and download/generation scope at user request."
+    }
+  ]
+}

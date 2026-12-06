@@ -1,0 +1,10 @@
+{
+  "name": "ze_toggle_theory",
+  "workshop_id": "3551455108",
+  "archive": "3551455108_dir.vpk",
+  "map_pattern": "ze_toggle_theory*",
+  "walkable_seeds": [],
+  "configured_name": "ze_toggle_theory",
+  "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3551455108",
+  "notes": "Default spawn seeding is a starting point. Verify all teleport-separated stages and ladder coverage."
+}

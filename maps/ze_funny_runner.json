@@ -1,0 +1,10 @@
+{
+  "name": "ze_funny_runner",
+  "workshop_id": "3606121800",
+  "archive": "3606121800_dir.vpk",
+  "map_pattern": "ze_funny_runner*",
+  "walkable_seeds": [],
+  "configured_name": "ze_funny_runner",
+  "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3606121800",
+  "notes": "Default spawn seeding is a starting point. Verify all teleport-separated stages and ladder coverage."
+}

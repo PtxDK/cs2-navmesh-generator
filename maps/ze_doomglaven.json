@@ -1,0 +1,10 @@
+{
+  "name": "ze_doomglaven",
+  "workshop_id": "3544592970",
+  "archive": "3544592970_dir.vpk",
+  "map_pattern": "ze_doomglaven*",
+  "walkable_seeds": [],
+  "configured_name": "ze_doomglaven",
+  "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3544592970",
+  "notes": "Default spawn seeding is a starting point. Verify all teleport-separated stages and ladder coverage."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ze_rooftop_runaway1_p",
+  "workshop_id": "3075946829",
+  "archive": "3075946829.vpk",
+  "map_pattern": "ze_rooftop_runaway1_p*",
+  "walkable_seeds": [],
+  "configured_name": "ze_rooftop_runaway1_p",
+  "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3075946829",
+  "notes": "Default spawn seeding is a starting point. Verify all teleport-separated stages and ladder coverage."
+}

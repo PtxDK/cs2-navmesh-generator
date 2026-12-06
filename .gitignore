@@ -1,0 +1,13 @@
+/work/
+/nav-output/
+/build/
+*.nav
+*.vpk
+*.vmap
+*.vmap_c
+*.log
+*.dll
+*.exe
+*.zip
+/download-logs/
+/maps/download-report.json

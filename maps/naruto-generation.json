@@ -1,0 +1,22 @@
+{
+  "map": "ze_naruto_z",
+  "generated_at": "2026-12-06T01:27:36.2511816Z",
+  "workshop_id": "3361027839",
+  "input_vmap_sha256": "801AB47DB00EB3B2B8EB57EF92B6D7466B869B804250FF73B1EBCB15B9FD5836",
+  "nav_sha256": "FE5CF3AAE78319DE35F004FEAED20CB156B0F21B16F8D5E7EFE23EFABF772A58",
+  "nav_bytes": 3163899,
+  "version": 36,
+  "areas": 29728,
+  "ladders": 5,
+  "auto_walkable_seeds": 64,
+  "independent_parser": "Source2Viewer CLI 21.2",
+  "deployed": true,
+  "coverage_verified": false,
+  "server_load_verified": false,
+  "server_path": "/home/cs2server/serverfiles/game/csgo/maps/ze_naruto_z.nav",
+  "server_backup": "/var/backups/zombie-escape/navmesh/20261206T013033Z",
+  "server_file_open_verified": true,
+  "nav_ignore_vpk_navdata": true,
+  "bot_pathfinding_verified": true,
+  "reliable_route_traversal_verified": false
+}
