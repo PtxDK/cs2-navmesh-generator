@@ -4,7 +4,7 @@ $ErrorActionPreference='Stop'
 $lock=Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot '../exporter.lock.json')|ConvertFrom-Json
 if($lock.repository -notmatch '^https://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$' -or $lock.commit -notmatch '^[a-f0-9]{40}$'){throw 'Invalid exporter dependency lock'}
 if(-not (Test-Path -LiteralPath $ExporterRoot)){
- & git clone --no-checkout ($lock.repository+'.git') $ExporterRoot
+ & git clone ($lock.repository+'.git') $ExporterRoot
  if($LASTEXITCODE -ne 0){throw 'Exporter clone failed'}
 }
 $actual=& git -C $ExporterRoot rev-parse HEAD 2>$null
