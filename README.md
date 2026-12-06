@@ -59,3 +59,11 @@ Close normal CS2 and Hammer before starting. The batch opens one owned Hammer to
 Validated files are copied to sibling `cs2fixes-zr-tools/navmeshes/`. Commit/publish them there for IaC to import through its verified ZR Tools GitHub release. The generator does not create direct IaC copies or modify the live game server.
 
 The MIT license covers this repository's orchestration code. The external exporter, Source2Viewer, SteamCMD and Workshop content retain their own licenses.
+
+## Community NAV-mesh contributions are very welcome!
+
+**Anyone is highly encouraged to open a pull request with newly generated or improved CS2 NAV meshes.** Contributions for additional ZE maps, better stage coverage, working ladders and improved connectivity are especially welcome. You do not need to be a plugin developer to contribute.
+
+Please include the NAV file, its matching `.nav.metadata.json` provenance, the map name and Workshop link, and a short description of what you generated or tested. Mention any known missing areas. Since generated files in `output/` are ignored by default, explicitly add the contributed NAV and metadata with `git add -f output/<map>.nav output/<map>.nav.metadata.json`. Do not include Workshop VPKs or extracted map assets.
+
+Accepted meshes can be validated and mirrored into `cs2fixes-zr-tools/navmeshes/` for release-based server deployment. PRs improving this generator and its map configurations are equally welcome!
