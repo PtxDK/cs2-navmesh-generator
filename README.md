@@ -58,6 +58,9 @@ No Workshop assets, decompiled map sources, native executable dependencies or cr
 
 ## Resumable all-map generation
 
+**Double-click [`Run-NavMesh-Queue.cmd`](Run-NavMesh-Queue.cmd) to start or resume the full queue.** It uses `maps.txt`, keeps completed files in `output/`, reuses existing meshes, and stages validated files into ZR Tools. It checks for an already-running queue and refuses to start alongside CS2/Hammer. The console stays open to show the result.
+
+
 `maps.txt` is the input queue: one configured map name per line, with `#` comments allowed. Completed NAVs and provenance remain in `output/`. Existing output NAVs are independently validated and reused, never regenerated; existing prior `nav-output/<map>/` results are imported on first run. An invalid existing output is reported as a failure rather than overwritten. Remove the particular output file explicitly to regenerate it.
 
 ```powershell
