@@ -67,3 +67,13 @@ The MIT license covers this repository's orchestration code. The external export
 Please include the NAV file, its matching `.nav.metadata.json` provenance, the map name and Workshop link, and a short description of what you generated or tested. Mention any known missing areas. Since generated files in `output/` are ignored by default, explicitly add the contributed NAV and metadata with `git add -f output/<map>.nav output/<map>.nav.metadata.json`. Do not include Workshop VPKs or extracted map assets.
 
 Accepted meshes can be validated and mirrored into `cs2fixes-zr-tools/navmeshes/` for release-based server deployment. PRs improving this generator and its map configurations are equally welcome!
+
+## Exporter dependency
+
+The required native exporter is published as [PtxDK/cs2-hammer-nav-exporter](https://github.com/PtxDK/cs2-hammer-nav-exporter), a fork of [Kroytz/cs2-hammer-nav-exporter](https://github.com/Kroytz/cs2-hammer-nav-exporter). Its upstream history and attribution are preserved. Clone it beside this repository, then check out the exact commit in `exporter.lock.json` before running `tools/Build-Exporter.ps1`. The exporter source is not copied into or relicensed under this generator's MIT license.
+
+```powershell
+git clone https://github.com/PtxDK/cs2-hammer-nav-exporter.git ../cs2-hammer-nav-exporter
+git -C ../cs2-hammer-nav-exporter checkout b07254a39d099b8ff2a76d3105e24c8ebb2e9852
+./tools/Build-Exporter.ps1
+```
